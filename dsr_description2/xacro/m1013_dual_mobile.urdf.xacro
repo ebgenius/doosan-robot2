@@ -164,7 +164,7 @@
   </joint>
 
   <!-- Instantiate left M1013 arm with prefix -->
-  <xacro:m1013_prefixed namespace="left" prefix="left_"/>
+  <xacro:m1013_prefixed namespace="left" prefix="left_" load_materials="false"/>
 
   <!-- Connect left arm to left shoulder -->
   <joint name="left_arm_mount" type="fixed">
@@ -174,7 +174,7 @@
   </joint>
 
   <!-- Instantiate right M1013 arm with prefix -->
-  <xacro:m1013_prefixed namespace="right" prefix="right_"/>
+  <xacro:m1013_prefixed namespace="right" prefix="right_" load_materials="false"/>
 
   <!-- Connect right arm to right shoulder -->
   <joint name="right_arm_mount" type="fixed">
