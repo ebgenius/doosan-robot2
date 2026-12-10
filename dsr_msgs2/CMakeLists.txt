@@ -194,7 +194,6 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "action/JogH2r.action"
   "action/MovejH2r.action"
   "action/MovelH2r.action"
-  "action/MultiJogH2r.action"
 
   DEPENDENCIES builtin_interfaces std_msgs action_msgs  
 )
