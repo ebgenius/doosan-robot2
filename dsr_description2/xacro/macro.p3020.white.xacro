@@ -19,7 +19,7 @@
             <visual>
                 <origin rpy="0 0 0" xyz="0 0 0"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_0_1.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_0_1.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -45,7 +45,7 @@
             <visual>
                 <origin xyz="0 0 -0.3943"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_1.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_1.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -53,7 +53,7 @@
             <visual>
                 <origin xyz="0 0 -0.3943"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_2.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_2.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -61,7 +61,7 @@
             <visual>
                 <origin xyz="0 0 -0.3943"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_3.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_3.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -69,7 +69,7 @@
             <visual>
                 <origin xyz="0 0 -0.3943"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_4.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_4.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -77,7 +77,7 @@
             <visual>
                 <origin xyz="0 0 -0.3943"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_5.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_1_5.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -132,7 +132,7 @@
                  <!-- <origin xyz="0 -0.2351 -0.3943" rpy="0  -1.5708 -1.-0.3943708"/> -->
                  <origin xyz="-0.3943 0 -0.2351" rpy="1.5708 0 1.5708"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_1.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_1.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -140,7 +140,7 @@
             <visual>
                  <origin xyz="-0.3943 0 -0.2351" rpy="1.5708 0 1.5708"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_2.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_2.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -148,7 +148,7 @@
             <visual>
                  <origin xyz="-0.3943 0 -0.2351" rpy="1.5708 0 1.5708"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_3.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_3.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -156,7 +156,7 @@
             <visual>
                  <origin xyz="-0.3943 0 -0.2351" rpy="1.5708 0 1.5708"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_4.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_4.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -172,7 +172,7 @@
             <visual>
                  <origin xyz="-0.3943 0 -0.2351" rpy="1.5708 0 1.5708"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_6.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_6.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -180,7 +180,7 @@
             <visual>
                  <origin xyz="-0.3943 0 -0.2351" rpy="1.5708 0 1.5708"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_7.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_7.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -188,7 +188,7 @@
             <visual>
                  <origin xyz="-0.3943 0 -0.2351" rpy="1.5708 0 1.5708"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_8.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_2_8.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -264,7 +264,7 @@
             <visual>
                 <origin rpy="1.5708 0 0" xyz="0 1.4043 -0.2351"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_3_1.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_3_1.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -272,7 +272,7 @@
             <visual>
                 <origin rpy="1.5708 0 0" xyz="0 1.4043 -0.2351"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_3_2.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_3_2.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -280,7 +280,7 @@
             <visual>
                 <origin rpy="1.5708 0 0" xyz="0 1.4043 -0.2351"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_3_3.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_3_3.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -288,7 +288,7 @@
             <visual>
                 <origin rpy="1.5708 0 0" xyz="0 1.4043 -0.2351"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_3_4.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_3_4.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -347,7 +347,7 @@
             <visual>
                 <origin rpy="1.5708 0 0" xyz="0 2.2943 -0.2079"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_5_1.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_5_1.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -355,7 +355,7 @@
             <visual>
                 <origin rpy="1.5708 0 0" xyz="0 2.2943 -0.2079"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_5_2.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_5_2.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -363,7 +363,7 @@
             <visual>
                 <origin rpy="1.5708 0 0" xyz="0 2.2943 -0.2079"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_5_3.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_5_3.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
@@ -404,7 +404,7 @@
             <visual>
                 <origin rpy="0 0 0" xyz="0 -0.2079 -2.4243"/>
                 <geometry>
-                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_6_1.STL"
+                    <mesh filename="package://dsr_description2/meshes/p3020/P3020_6_1.glb"
                         scale="0.001 0.001 0.001"/>
                 </geometry>
                 <material name="dr_white"/>
