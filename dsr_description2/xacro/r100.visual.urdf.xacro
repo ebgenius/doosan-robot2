@@ -58,7 +58,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/body.stl"/>
+          <mesh filename="package://dsr_description2/meshes/r100/body.glb"/>
         </geometry>
         <material name="r100_clearpath_black" />
       </visual>
@@ -94,7 +94,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 ${math.pi}" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/side-cover.stl"/>
+          <mesh filename="package://dsr_description2/meshes/r100/side-cover.glb"/>
         </geometry>
         <material name="r100_clearpath_yellow" />
       </visual>
@@ -109,7 +109,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/side-cover.stl"/>
+          <mesh filename="package://dsr_description2/meshes/r100/side-cover.glb"/>
         </geometry>
         <material name="r100_clearpath_yellow" />
       </visual>
@@ -131,7 +131,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/end-cover.stl" />
+          <mesh filename="package://dsr_description2/meshes/r100/end-cover.glb" />
         </geometry>
         <material name="r100_clearpath_black" />
       </visual>
@@ -153,7 +153,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 ${math.pi}" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/end-cover.stl" />
+          <mesh filename="package://dsr_description2/meshes/r100/end-cover.glb" />
         </geometry>
         <material name="r100_clearpath_black" />
       </visual>
@@ -181,7 +181,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/lights.stl" />
+          <mesh filename="package://dsr_description2/meshes/r100/lights.glb" />
         </geometry>
         <material name="r100_clearpath_white" />
       </visual>
@@ -196,7 +196,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 ${math.pi}" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/lights.stl" />
+          <mesh filename="package://dsr_description2/meshes/r100/lights.glb" />
         </geometry>
         <material name="r100_clearpath_red" />
       </visual>
@@ -219,7 +219,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 ${math.pi/2} 0" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/axle.stl" />
+          <mesh filename="package://dsr_description2/meshes/r100/axle.glb" />
         </geometry>
         <material name="r100_clearpath_black" />
       </visual>
@@ -264,7 +264,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://dsr_description2/meshes/r100/top.stl" />
+          <mesh filename="package://dsr_description2/meshes/r100/top.glb" />
         </geometry>
         <material name="r100_clearpath_black" />
       </visual>
